@@ -41,7 +41,7 @@
 <ul>
 <h3>
 <li>Step One</li>
-<img src="stepone.jpg" alt="Step One" width="861" height="488">
+![](Blog/stepone.jpg)
 
 <li>Step Two</li>
 <img src="steptwo.jpg" alt="Step Two" width="861" height="488">
