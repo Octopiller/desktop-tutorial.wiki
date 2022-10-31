@@ -8,7 +8,7 @@
 
 <meta charset="utf-8">
 
-<link rel="stylesheet" type="text/css" href="setup.css">
+<link rel="stylesheet" type="text/css" href="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/setup.css">
 
 </head>
 
