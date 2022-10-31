@@ -4,7 +4,7 @@
 
 <head>
 
-<title>Mat's Tech Blog</title>
+<!--<title>Mat's Tech Blog</title>/--!>
 
 <meta charset="utf-8">
 
