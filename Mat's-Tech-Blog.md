@@ -30,8 +30,8 @@
 
 <h2>VMware instructions for Windows Install</h2>
 
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/gyb9tyCtVAM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</video>
+<!--<p><iframe width="560" height="315" src="https://www.youtube.com/embed/gyb9tyCtVAM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</video>/--!>
 
 <span class="step"><b>Having a difficult time installing your VM for class?<br>
  Use the step by step guide below to setup your VM.</b></span><br>
