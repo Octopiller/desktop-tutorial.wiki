@@ -79,19 +79,19 @@
 <img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepeleven.jpg" alt="Step Eleven" width="861" height="488">
 
 <li>Step Twelve</li>
-<img src="steptwelve.jpg" alt="Step Twelve" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/steptwelve.jpg" alt="Step Twelve" width="861" height="488">
 
 <li>Step Thirteen</li>
 <span class="red"><b>Check the IP before connecting</b></span><br>
-<img src="stepthirteen.jpg" alt="Step Thirteen" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepthirteen.jpg" alt="Step Thirteen" width="861" height="488">
 
 <li>Step Fourteen</li>
 <span class="red"><b>Log in</b></span><br>
-<img src="stepfourteen.jpg" alt="Step Fourteen" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepfourteen.jpg" alt="Step Fourteen" width="861" height="488">
 
 <li>Step Fifteen</li>
 <span class="red"><b>Congratulations, you have a brand new Virtual Machine.</b></span><br>
-<img src="stepfifteen.jpg" alt="Step Fifteen" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepfifteen.jpg" alt="Step Fifteen" width="861" height="488">
 
 
 </h3>
