@@ -44,11 +44,11 @@
 <img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepone.jpg" alt="Step One" width="861" height="488">
 
 <li>Step Two</li>
-<img src="steptwo.jpg" alt="Step Two" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/steptwo.jpg" alt="Step Two" width="861" height="488">
 
 <li>Step Three</li>
 <span class="red"><b>**Note: Make sure you are logged in under your student account(@saintleo.edu) in the top right of the page. **</b></span>
-<img src="stepthree.jpg" alt="Step Three" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepthree.jpg" alt="Step Three" width="861" height="488">
 
 <li>Step Four</li>
 <img src="stepfour.jpg" alt="Step Four" width="861" height="488">
