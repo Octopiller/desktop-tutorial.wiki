@@ -41,7 +41,7 @@
 <ul>
 <h3>
 <li>Step One</li>
-![](Blog/stepone.jpg)
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepone.jpg" alt="Step One" width="861" height="488">
 
 <li>Step Two</li>
 <img src="steptwo.jpg" alt="Step Two" width="861" height="488">
