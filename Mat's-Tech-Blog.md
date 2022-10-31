@@ -51,20 +51,20 @@
 <img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepthree.jpg" alt="Step Three" width="861" height="488">
 
 <li>Step Four</li>
-<img src="stepfour.jpg" alt="Step Four" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepfour.jpg" alt="Step Four" width="861" height="488">
 
 <li>Step Five</li>
-<img src="stepfive.jpg" alt="Step Five" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepfive.jpg" alt="Step Five" width="861" height="488">
 
 <li>Step Six</li>
-<img src="stepsix.jpg" alt="Step Six" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepsix.jpg" alt="Step Six" width="861" height="488">
 
 <li>Step Seven</li>
-<img src="stepseven.jpg" alt="Step Seven" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepseven.jpg" alt="Step Seven" width="861" height="488">
 
 <li>Step Eight</li>
 <span class="red"><b>**Note: Make sure to check the licensing box under the “Create” button. **</b></span><br>
-<img src="stepeight.jpg" alt="Step Eight" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepeight.jpg" alt="Step Eight" width="861" height="488">
 
 
 <li>Step Nine</li>
@@ -72,11 +72,11 @@
 
 <li>Step Ten</li>
 <span class="red"><b>Your VM has been created!</b></span><br>
-<img src="stepten.jpg" alt="Step Ten" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepten.jpg" alt="Step Ten" width="861" height="488">
 
 <li>Step Eleven</li>
 <span class="red"><b>Access your VM</b></span><br>
-<img src="stepeleven.jpg" alt="Step Eleven" width="861" height="488">
+<img src="https://github.com/Octopiller/desktop-tutorial/blob/79b8d354aff61ec2af52ac7b55205be95c9ef1fe/Blog/stepeleven.jpg" alt="Step Eleven" width="861" height="488">
 
 <li>Step Twelve</li>
 <img src="steptwelve.jpg" alt="Step Twelve" width="861" height="488">
